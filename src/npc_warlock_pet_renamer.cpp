@@ -2,6 +2,10 @@
  * Credits: silviu20092
  */
 
+#include <algorithm>
+#include "CharmInfo.h"
+#include "ObjectMgr.h"
+#include "WorldSession.h"
 #include "ScriptMgr.h"
 #include "ScriptedGossip.h"
 #include "Player.h"
